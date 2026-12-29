@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # lovasz-plummer-counterexample-lean
 
 Standalone, zero-import Lean `4.37.1` formalization of the structural core, tight-cut matching pattern, quadratic order expansion, matching-count bounds, and super-exponential refutation of Conjecture 1.1 (Lovasz-Plummer 1986) for every `r >= 4` from `arXiv:2612.37189` (Cheng Zhao and Lei Zhang, *"Counterexamples to the Lovasz-Plummer conjecture"*, December 27, 2026).
